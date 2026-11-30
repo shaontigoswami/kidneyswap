@@ -1,0 +1,3 @@
+model,accuracy,roc_auc,always_say_success
+Logistic regression,0.716,0.738,0.635
+Random forest,0.724,0.712,0.635
