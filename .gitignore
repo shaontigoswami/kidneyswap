@@ -1,0 +1,13 @@
+# Virtual environment (libraries installed on this laptop only)
+.venv/
+
+# Python's auto-made cache files
+__pycache__/
+
+# Jupyter's auto-saved backup copies of the notebook
+.ipynb_checkpoints/
+
+# Personal notes and local settings (kept on this laptop only)
+CLAUDE.md
+CLAUDE.local.md
+.claude/

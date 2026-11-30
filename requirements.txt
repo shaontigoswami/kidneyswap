@@ -1,0 +1,11 @@
+# Libraries needed to run the KidneySwap app.
+# Tested on Python 3.14 (Windows). Needs Python 3.12 or newer.
+# On Streamlit Community Cloud, pick Python 3.12+ in "Advanced settings".
+pandas==3.1.1
+numpy==2.5.5
+networkx==3.7
+scikit-learn==1.9.1
+# PuLP 3 uses the classic API and ships the free CBC solver built in
+pulp==3.3.2
+plotly==7.2.0
+streamlit==1.67.0
