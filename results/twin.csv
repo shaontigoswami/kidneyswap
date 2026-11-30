@@ -1,0 +1,41 @@
+seed,policy,total_pairs,real_successful,avg_wait_months,high_pra_helped,still_waiting,dropped_out
+0,(a) Monthly + count,130,65,2.35,12,50,15
+0,(b) Monthly + expected,130,64,2.09,11,51,15
+0,(c) Monthly + expected + fairness 1,130,70,2.47,14,47,13
+0,(d) Every 3 months + expected,130,51,3.71,4,58,21
+1,(a) Monthly + count,130,54,1.65,10,62,14
+1,(b) Monthly + expected,130,49,1.86,7,65,16
+1,(c) Monthly + expected + fairness 1,130,45,2.07,12,71,14
+1,(d) Every 3 months + expected,130,48,2.88,8,65,17
+2,(a) Monthly + count,125,58,2.38,10,52,15
+2,(b) Monthly + expected,125,48,1.54,6,63,14
+2,(c) Monthly + expected + fairness 1,125,43,2.63,10,67,15
+2,(d) Every 3 months + expected,125,41,3.22,5,69,15
+3,(a) Monthly + count,126,59,3.2,14,50,17
+3,(b) Monthly + expected,126,61,2.31,11,48,17
+3,(c) Monthly + expected + fairness 1,126,64,2.77,16,45,17
+3,(d) Every 3 months + expected,126,49,3.08,5,58,19
+4,(a) Monthly + count,136,53,3.32,18,59,24
+4,(b) Monthly + expected,136,62,2.56,15,62,12
+4,(c) Monthly + expected + fairness 1,136,64,2.78,21,59,13
+4,(d) Every 3 months + expected,136,40,3.92,8,79,17
+5,(a) Monthly + count,128,48,2.29,8,60,20
+5,(b) Monthly + expected,128,48,1.88,11,57,23
+5,(c) Monthly + expected + fairness 1,128,48,2.23,14,57,23
+5,(d) Every 3 months + expected,128,40,2.62,6,64,24
+6,(a) Monthly + count,133,46,2.59,10,70,17
+6,(b) Monthly + expected,133,44,2.5,5,72,17
+6,(c) Monthly + expected + fairness 1,133,52,2.87,14,68,13
+6,(d) Every 3 months + expected,133,49,4.08,9,66,18
+7,(a) Monthly + count,117,43,2.88,10,61,13
+7,(b) Monthly + expected,117,45,1.8,10,59,13
+7,(c) Monthly + expected + fairness 1,117,45,2.96,15,58,14
+7,(d) Every 3 months + expected,117,38,3.84,7,62,17
+8,(a) Monthly + count,123,42,2.9,11,64,17
+8,(b) Monthly + expected,123,45,2.31,13,63,15
+8,(c) Monthly + expected + fairness 1,123,47,2.83,16,57,19
+8,(d) Every 3 months + expected,123,36,4.03,5,66,21
+9,(a) Monthly + count,130,58,2.98,7,55,17
+9,(b) Monthly + expected,130,51,1.9,6,62,17
+9,(c) Monthly + expected + fairness 1,130,57,2.75,8,59,14
+9,(d) Every 3 months + expected,130,50,3.66,8,62,18
