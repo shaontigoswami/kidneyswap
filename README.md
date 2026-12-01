@@ -4,7 +4,7 @@ Kidney exchange matching with machine learning, optimization, a fairness slider,
 
 > **Simulated data. Educational demo. Not a medical tool.**
 
-**Live demo:** (coming soon)
+**Live demo:** https://kidneyswap.streamlit.app
 
 ---
 
