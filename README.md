@@ -193,8 +193,6 @@ python model.py                   # model comparison + replay test -> results/
 python twin.py                    # 12-month digital twin -> results/
 ```
 
-To use the notebook: `pip install jupyter`, then `jupyter notebook notebook.ipynb`.
-
 On Streamlit Community Cloud, choose **Python 3.12 or newer** in "Advanced settings".
 
 ## Files
@@ -206,6 +204,5 @@ On Streamlit Community Cloud, choose **Python 3.12 or newer** in "Advanced setti
 | `twin.py` | 12-month digital twin and policy comparison |
 | `run_pipeline.py` | One-command job: load, check, predict, optimize, report, alert |
 | `app.py` | Streamlit web page with 4 tabs |
-| `notebook.ipynb` | Step-by-step learning notebook with saved outputs and interview questions |
 | `data/new_pairs.csv` | Sample input for the pipeline (simulated) |
 | `results/*.csv` | Saved results from `model.py` and `twin.py` (used by the app) |

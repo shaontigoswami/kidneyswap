@@ -10,6 +10,9 @@ __pycache__/
 # Reports made by run_pipeline.py (re-created on every run)
 reports/
 
+# Personal learning notebook (kept on this laptop only)
+notebook.ipynb
+
 # Personal notes and local settings (kept on this laptop only)
 CLAUDE.md
 CLAUDE.local.md
