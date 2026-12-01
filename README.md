@@ -42,7 +42,7 @@ flowchart LR
     G --> H[8. Report + alert]
 ```
 
-## How it works (simple English)
+## How it works
 
 - **Pairs** (`data.py`): each patient has a donor who does not fit them, because the blood type is wrong or because the
   patient's body would attack that kidney (a *positive crossmatch*). Each person has a blood type, an age, and 6 HLA tissue markers.
@@ -151,7 +151,7 @@ Honest reading:
 
 ## What I learned
 
-- **Accuracy can fool you.** I first tested a real public dataset of kidney transplant recipients (2014-2019, 436 patients, CSV, CC BY 4.0).
+- **Accuracy.** I first tested a real public dataset of kidney transplant recipients (2014-2019, 436 patients, CSV, CC BY 4.0).
   It had only 31 graft losses. Logistic regression (donor age, age gap, PRA level, HLA mismatch) scored **94.3% accuracy**,
   but always saying "success" also scored 94.3%. Its **ROC AUC was 0.535**, close to guessing, and every predicted chance fell between 0.82 and 0.98.
   With so few failures there was almost nothing to learn, so I used simulated history to show the method.
